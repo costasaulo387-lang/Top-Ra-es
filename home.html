@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Rações - Início</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🐾 Top Rações</h1>
+    <nav>
+      <a href="#">Novidades</a>
+      <a href="#">Produtos</a>
+      <a href="#" id="cartBtn">🛒 Carrinho (<span id="cartCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="novidades">
+      <h2>🌟 Novidades</h2>
+      <p>Confira as últimas novidades em rações e acessórios para seu pet!</p>
+    </section>
+
+    <section class="produtos">
+      <h2>🐶 Produtos</h2>
+      <div class="produto-lista">
+        <div class="produto">
+          <h3>Ração Premium Cães Adultos</h3>
+          <p>R$ 89,90</p>
+          <button onclick="addToCart('Ração Premium Cães Adultos')">Adicionar</button>
+        </div>
+
+        <div class="produto">
+          <h3>Ração Gatos Filhotes</h3>
+          <p>R$ 59,90</p>
+          <button onclick="addToCart('Ração Gatos Filhotes')">Adicionar</button>
+        </div>
+
+        <div class="produto">
+          <h3>Biscoito Canino</h3>
+          <p>R$ 19,90</p>
+          <button onclick="addToCart('Biscoito Canino')">Adicionar</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="carrinho" class="hidden">
+      <h2>🛒 Seu Carrinho</h2>
+      <ul id="cartItems"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
